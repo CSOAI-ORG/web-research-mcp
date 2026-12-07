@@ -1,4 +1,3 @@
-[![MCP Scorecard: 80/100](https://img.shields.io/badge/proofof.ai-80%2F100-5b21b6)](https://proofof.ai/scorecard/web-research-mcp.html)
 
 # Web Research MCP
 
@@ -11,7 +10,6 @@ mcp-name: io.github.CSOAI-ORG/web-research-mcp
 # Web Research MCP Server
 
 [![PyPI](https://img.shields.io/pypi/v/web-research-mcp)](https://pypi.org/project/web-research-mcp/) [![Python](https://img.shields.io/pypi/pyversions/web-research-mcp)](https://pypi.org/project/web-research-mcp/)
-
 
 > **By [MEOK AI Labs](https://meok.ai)** — Sovereign AI tools for everyone.
 
@@ -87,7 +85,6 @@ MIT © [CSOAI-ORG](https://github.com/CSOAI-ORG)
 [![MIT License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 [![MEOK AI Labs](https://img.shields.io/badge/MEOK_AI_Labs-255+_servers-purple)](https://meok.ai)
 
-
 ## Quick Install
 
 | Client | Install |
@@ -151,7 +148,5 @@ Build something that touches users? You need compliance. MEOK ships 38 governanc
 npx meok-setup --pack governance
 ```
 
-
 → Full catalogue: [councilof.ai](https://councilof.ai)
 → MEOK AI Labs: [meok.ai](https://meok.ai)
-
